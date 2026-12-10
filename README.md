@@ -1,6 +1,9 @@
 # skin cancer diagnostic system
 
-using flask
+| Date | Paper                            |
+| ---- | -------------------------------- |
+| 2022-08-22 | [Skin Diagnostic System](https://drive.google.com/file/d/1VxT03oelZTHMT4CE5B9OMsknBR-qpLbK/view?usp=sharing) |
+
 
 ## installation steps
 
